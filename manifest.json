@@ -1,0 +1,26 @@
+{
+  "name": "Sınav Hazırlık Platformu",
+  "short_name": "Sınav Hazırlık",
+  "description": "Sigortacılık & BES sınavı için flashcard ve quiz platformu",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f0f4f8",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "lang": "tr",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
